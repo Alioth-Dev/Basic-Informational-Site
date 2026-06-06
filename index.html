@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home</title>
+  <style>
+    body {
+      background: #fff9c4;
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+    nav a {
+      margin: 0 10px;
+      font-size: 1.2rem;
+      color: #e63946;
+      text-decoration: none;
+      font-weight: bold;
+      border: 3px solid #e63946;
+      padding: 5px 12px;
+      border-radius: 8px;
+    }
+    nav a:hover { background: #e63946; color: white; }
+    h1 { font-size: 3rem; margin: 30px 0 10px; }
+    .cat { margin-top: 20px; }
+
+    /* tail wag */
+    @keyframes wag {
+      0%,100% { transform: rotate(0deg); transform-origin: 60px 120px; }
+      50%      { transform: rotate(25deg); transform-origin: 60px 120px; }
+    }
+    #tail-home { animation: wag 0.6s ease-in-out infinite; }
+
+    /* blink */
+    @keyframes blink {
+      0%,90%,100% { transform: scaleY(1); }
+      95%          { transform: scaleY(0.05); }
+    }
+    .eyes { animation: blink 3s infinite; transform-origin: center; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="about">About</a>
+    <a href="contact-me">Contact</a>
+  </nav>
+
+  <h1>🏠 Welcome Home!</h1>
+  <p>you found me, good job human.</p>
+
+  <div class="cat">
+    <svg width="160" height="180" viewBox="0 0 160 180" xmlns="http://www.w3.org/2000/svg">
+      <!-- tail -->
+      <path id="tail-home" d="M60,140 Q20,160 30,180" stroke="#f4a261" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <!-- body -->
+      <ellipse cx="80" cy="130" rx="45" ry="38" fill="#f4a261"/>
+      <!-- head -->
+      <circle cx="80" cy="72" r="38" fill="#f4a261"/>
+      <!-- ears -->
+      <polygon points="48,45 38,15 62,38" fill="#f4a261"/>
+      <polygon points="112,45 122,15 98,38" fill="#f4a261"/>
+      <polygon points="50,43 42,22 60,38" fill="#ffb7c5"/>
+      <polygon points="110,43 118,22 100,38" fill="#ffb7c5"/>
+      <!-- face -->
+      <g class="eyes">
+        <circle cx="66" cy="68" r="8" fill="white"/>
+        <circle cx="94" cy="68" r="8" fill="white"/>
+        <circle cx="68" cy="70" r="4" fill="#333"/>
+        <circle cx="96" cy="70" r="4" fill="#333"/>
+        <circle cx="69" cy="68" r="1.5" fill="white"/>
+        <circle cx="97" cy="68" r="1.5" fill="white"/>
+      </g>
+      <!-- nose -->
+      <polygon points="80,80 76,85 84,85" fill="#e63946"/>
+      <!-- mouth -->
+      <path d="M76,85 Q80,90 84,85" stroke="#333" stroke-width="1.5" fill="none"/>
+      <!-- whiskers -->
+      <line x1="45" y1="80" x2="68" y2="83" stroke="#333" stroke-width="1.5"/>
+      <line x1="45" y1="86" x2="68" y2="86" stroke="#333" stroke-width="1.5"/>
+      <line x1="92" y1="83" x2="115" y2="80" stroke="#333" stroke-width="1.5"/>
+      <line x1="92" y1="86" x2="115" y2="86" stroke="#333" stroke-width="1.5"/>
+      <!-- paws -->
+      <ellipse cx="58" cy="162" rx="14" ry="9" fill="#f4a261"/>
+      <ellipse cx="102" cy="162" rx="14" ry="9" fill="#f4a261"/>
+    </svg>
+  </div>
+
+</body>
+</html>

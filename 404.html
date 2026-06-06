@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>404 - Lost!</title>
+  <style>
+    body {
+      background: #ffe5d9;
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+    nav a {
+      margin: 0 10px;
+      font-size: 1.2rem;
+      color: #c1121f;
+      text-decoration: none;
+      font-weight: bold;
+      border: 3px solid #c1121f;
+      padding: 5px 12px;
+      border-radius: 8px;
+    }
+    nav a:hover { background: #c1121f; color: white; }
+    h1 { font-size: 5rem; margin: 20px 0 0; }
+    h2 { font-size: 1.4rem; margin: 0 0 10px; }
+
+    /* dizzy spin */
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    #stars { animation: spin 3s linear infinite; transform-origin: 90px 50px; }
+
+    /* wobble */
+    @keyframes wobble {
+      0%,100% { transform: rotate(-5deg); }
+      50%      { transform: rotate(5deg); }
+    }
+    #cat-body { animation: wobble 0.5s ease-in-out infinite; transform-origin: 90px 130px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="about">About</a>
+    <a href="contact-me">Contact</a>
+  </nav>
+
+  <h1>404</h1>
+  <h2>uh oh. this page ran away. 🐾</h2>
+
+  <svg width="180" height="210" viewBox="0 0 180 210" xmlns="http://www.w3.org/2000/svg">
+    <!-- dizzy stars -->
+    <g id="stars">
+      <text x="60" y="30" font-size="16">⭐</text>
+      <text x="100" y="28" font-size="14">✨</text>
+      <text x="82" y="42" font-size="12">💫</text>
+    </g>
+
+    <g id="cat-body">
+      <!-- body -->
+      <ellipse cx="90" cy="150" rx="48" ry="40" fill="#c77dff"/>
+      <!-- head -->
+      <circle cx="90" cy="82" r="40" fill="#c77dff"/>
+      <!-- ears -->
+      <polygon points="56,56 46,24 70,50" fill="#c77dff"/>
+      <polygon points="124,56 134,24 110,50" fill="#c77dff"/>
+      <polygon points="58,54 50,30 68,48" fill="#ffb7c5"/>
+      <polygon points="122,54 130,30 112,48" fill="#ffb7c5"/>
+
+      <!-- X eyes (dizzy) -->
+      <text x="62" y="82" font-size="18" fill="#333" font-weight="bold">✕</text>
+      <text x="94" y="82" font-size="18" fill="#333" font-weight="bold">✕</text>
+
+      <!-- nose + mouth -->
+      <polygon points="90,88 86,93 94,93" fill="#e63946"/>
+      <path d="M80,100 Q90,94 100,100" stroke="#333" stroke-width="2" fill="none"/>
+
+      <!-- whiskers -->
+      <line x1="50" y1="88" x2="78" y2="90" stroke="#555" stroke-width="1.5"/>
+      <line x1="50" y1="94" x2="78" y2="94" stroke="#555" stroke-width="1.5"/>
+      <line x1="102" y1="90" x2="130" y2="88" stroke="#555" stroke-width="1.5"/>
+      <line x1="102" y1="94" x2="130" y2="94" stroke="#555" stroke-width="1.5"/>
+
+      <!-- feet -->
+      <ellipse cx="70" cy="182" rx="16" ry="9" fill="#c77dff"/>
+      <ellipse cx="110" cy="182" rx="16" ry="9" fill="#c77dff"/>
+    </g>
+  </svg>
+
+</body>
+</html>
